@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CentralitaWF/1.0.0": {
+        "dependencies": {
+          "ModelosCentralita": "1.0.0"
+        },
+        "runtime": {
+          "CentralitaWF.dll": {}
+        }
+      },
+      "ModelosCentralita/1.0.0": {
+        "runtime": {
+          "ModelosCentralita.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CentralitaWF/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ModelosCentralita/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

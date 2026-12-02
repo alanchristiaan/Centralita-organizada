@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CentralitaExcepciones/CentralitaExcepciones.csproj" Id="1c57cc26-b721-4cb8-9895-f5c6b1dee817" />
+  <Project Path="CentralitaWF/CentralitaWF.csproj" Id="44b460ed-ac69-4a7a-9a28-f47f44a4013e" />
+  <Project Path="ClassLibrary2/ModelosCentralita.csproj" />
+  <Project Path="MainCentralita/MainCentralita.csproj" Id="96490765-1138-4393-959e-fc03f3fd9fc9" />
+</Solution>
